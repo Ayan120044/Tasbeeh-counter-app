@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counterApp</title>
+    <link rel="stylesheet" href="counterApp.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="theme">
+        <i class="fa-solid fa-sun"></i>
+        Theme
+    </div>
+    <div id="container">
+        <section id="header">
+            <p>Digital Tasbeeh</p>
+            <h1>تسبیح</h1>
+            <select name="Dhikr-sec" id="dhikr">
+                <option value="Subhan Allah">سُبْحَانَ ٱللَّٰه</option>
+                <option value="Alhamdulillah">ٱلْـحَـمْـدُ للهِ</option>
+                <option value="Allahu Akbar">ٱللَّٰهُ أَكْبَر</option>
+                <option value="La ilaha illallah">لَا إِلَٰهَ إِلَّا ٱللَّٰه</option>
+                <option value="Astaghfirullah">أَسْتَغْفِرُ ٱللّٰه</option>
+                <option value="La hawla wa la quwwata illa billah">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّٰه</option>
+            </select>
+        </section>
+        <section id="main">
+            <div id="dhikrContainer">
+                <h1>سُبْحَانَ ٱللَّٰه</h1>
+                <p>Subhan Allah</p>
+            </div>
+            <div id="countContainer">
+                <h1>0</h1>
+                <p>Count</p>
+            </div>
+        </section>
+        <section id="footer">
+            <div id="countbtn">Tap</div>
+            <div id="set">
+                <div class="setbtn" id="reset">Reset</div>
+                <div class="setbtn" id="target">Target</div>
+            </div>
+        </section>
+    </div>
+    <script src="counterApp.js"></script>
+</body>
+</html>
